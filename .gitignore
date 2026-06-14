@@ -1,0 +1,25 @@
+﻿# 認証情報（絶対にGitに含めない）
+credentials.json
+token.json
+
+# 環境変数
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# ログ
+*.txt
+*.log
+
+# 画像
+*.jpg
+*.png
+
+# OS
+.DS_Store
+desktop.ini
